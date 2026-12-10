@@ -1,0 +1,44 @@
+## Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+publish/
+
+## Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.dbmdl
+*.jfm
+
+## Test results
+TestResults/
+[Tt]est[Rr]esult*/
+*.trx
+*.coverage
+*.coveragexml
+
+## NuGet
+packages/
+*.nupkg
+*.snupkg
+project.lock.json
+project.assets.json
+
+## ASP.NET
+*.publishsettings
+appsettings.*.local.json
+.env
+.env.*
+
+## IDE and OS files
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
